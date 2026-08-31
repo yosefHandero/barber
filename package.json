@@ -1,0 +1,12 @@
+{
+  "name": "open-chair-web-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run serve.ts",
+    "build": "bash ./build-static.sh",
+    "start": "bun run serve.ts",
+    "publish": "bash ./publish.sh",
+    "go-live": "bash ./go-live.sh"
+  }
+}
